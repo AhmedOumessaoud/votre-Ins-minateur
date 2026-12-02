@@ -1,5 +1,5 @@
-﻿export type Pair = [string,string];
-export const config = { whatsapp: '', phone: '', email: '', address: '', facebook: 'https://www.facebook.com/share/1HthLSaD6s/', bookPrice: null, officialLogo: '', bookCover: '/assets/book.webp' };
+export type Pair = [string,string];
+export const config = { whatsapp: '', phone: '', email: '', address: '', facebook: 'https://www.facebook.com/share/1HthLSaD6s/', bookPrice: null, officialLogo: '', bookCover: '/assets/book-reference.webp' };
 export const nav: Pair[] = [['الرئيسية','Accueil'],['عن التعاونية','À propos'],['خدماتنا','Services'],['السلالات','Races'],['الملقحون','Annuaire'],['دليل الملقح','Le guide'],['نصائح','Conseils']];
 export const navIds=['home','about','services','breeds','directory','book','articles'];
 export const services: {name:Pair; description:Pair;icon:string}[] = [

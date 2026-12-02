@@ -1,0 +1,51 @@
+/* Icons occupy real layout space; text never sits underneath them. */
+.lucide{stroke-width:1.9;vertical-align:middle}
+button>svg,a>svg{display:block;flex:0 0 auto}
+.section-heading h2,.about-copy h2,.book-copy h2,.join-banner h2{min-width:0;gap:12px}
+.section-heading h2>svg,.about-copy h2>svg,.book-copy h2>svg,.join-banner h2>svg{width:30px;height:30px;flex:0 0 30px}
+.action-card>svg{width:42px;height:42px;flex:0 0 42px}
+.service-icon>svg{width:32px;height:32px}
+.btn>svg{width:21px;height:21px;flex:0 0 21px}
+.floating-wa>svg{width:29px;height:29px}
+@media(max-width:700px){
+ .reference-mobile .ref-title{gap:8px;min-width:0;align-items:center}
+ .reference-mobile .ref-title>svg{position:static;display:block;flex:0 0 auto;width:1.12em;height:1.12em;margin:0;opacity:1}
+ .ref-title-text{min-width:0;overflow-wrap:normal}
+ .reference-mobile .ref-actions{gap:12px;align-items:stretch;padding-block:22px}
+ .reference-mobile .ref-actions article{padding:18px 12px 14px;border-radius:23px;min-width:0;gap:0}
+ .reference-mobile .ref-actions .ref-title{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:10px;margin:0;width:100%;min-height:0;font-size:clamp(17px,3.9vw,25px);line-height:1.5}
+ .reference-mobile .ref-actions .ref-title>svg{display:block;position:static;box-sizing:border-box;width:46px;height:46px;padding:9px;border-radius:14px;background:#edf6e7;color:#23732e;stroke-width:1.8}
+ .reference-mobile .ref-actions .ref-request .ref-title>svg{background:#ffffff1f;color:white}
+ .reference-mobile .ref-actions .ref-title-text{display:block;width:100%;text-align:center;line-height:1.5}
+ .reference-mobile .ref-actions h3{margin:7px 0 0;font-size:clamp(10px,2.1vw,14px);line-height:1.5;min-height:21px}
+ .reference-mobile .ref-actions p{margin-block:15px 20px;font-size:clamp(12px,2.6vw,17px);line-height:1.85}
+ .reference-mobile .ref-actions button{margin-top:auto;min-height:43px;padding:9px 8px;gap:7px;line-height:1.65;flex-direction:row;font-size:clamp(10px,2.3vw,15px)}
+ .reference-mobile .ref-actions button>svg{width:23px;height:23px;flex:0 0 23px}
+ .reference-mobile .ref-request .ref-yellow>svg{color:#154b18}
+ .reference-mobile .ref-green>svg,.reference-mobile .ref-yellow>svg{flex:0 0 auto;position:static;vertical-align:middle}
+ .reference-mobile .ref-green,.reference-mobile .ref-yellow{align-items:center;gap:7px;line-height:1.5}
+ .reference-mobile .ref-service-grid>button{gap:0;justify-content:flex-start;min-width:0}
+ .reference-mobile .ref-service-grid>button>svg{height:clamp(26px,6.5vw,42px);width:clamp(26px,6.5vw,42px);margin:0 0 10px;display:block;flex:0 0 auto;stroke-width:1.8}
+ .reference-mobile .ref-book .ref-title{white-space:normal;line-height:1.5;align-items:flex-start}
+ .reference-mobile .ref-book .ref-title>svg{margin-top:4px;width:24px;height:24px;flex-basis:24px}
+ .reference-mobile .ref-book-features>span{gap:9px;min-width:0}
+ .reference-mobile .ref-book-features svg{position:static;display:block;width:25px;height:25px;flex:0 0 25px}
+ .reference-mobile .ref-joins .ref-title{line-height:1.35;gap:9px;align-items:center}
+ .reference-mobile .ref-joins .ref-title>svg{width:clamp(24px,6vw,35px);height:clamp(24px,6vw,35px);flex:0 0 auto}
+ .reference-mobile .ref-joins button{min-height:36px;line-height:1.5;gap:7px}
+ .reference-mobile .ref-joins button>svg{width:20px;height:20px;flex:0 0 20px}
+ .reference-mobile .ref-members p>svg{width:12px;height:12px;flex:0 0 12px}
+ .reference-mobile .ref-demo>svg{width:14px;height:14px;flex:0 0 14px}
+ .reference-mobile .ref-members .ref-green>svg{width:16px;height:16px;flex:0 0 16px}
+ .reference-mobile .ref-hero-cta>svg{width:clamp(27px,7vw,44px);height:clamp(27px,7vw,44px);flex:0 0 auto}
+ .reference-mobile .ref-social svg{width:23px;height:23px;display:block}
+ .reference-mobile .ref-footer a,.reference-mobile .ref-footer button{gap:6px;align-items:center}
+ .reference-mobile .ref-footer a>svg,.reference-mobile .ref-footer button>svg{width:14px;height:14px;flex:0 0 14px}
+}
+@media(max-width:360px){
+ .reference-mobile .ref-actions{gap:8px}
+ .reference-mobile .ref-actions article{padding-inline:9px}
+ .reference-mobile .ref-actions .ref-title{font-size:16px}
+ .reference-mobile .ref-actions button{font-size:10px;gap:5px;padding-inline:5px}
+ .reference-mobile .ref-actions button>svg{width:20px;height:20px;flex-basis:20px}
+}

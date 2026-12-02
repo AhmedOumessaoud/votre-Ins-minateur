@@ -1,0 +1,11 @@
+.brand-mark{overflow:hidden;padding:0;border:0}.brand-mark>img{height:100%;width:100%;object-fit:contain;border-radius:50%}.footer-brand>img{width:64px;height:64px;object-fit:contain;border-radius:50%}
+@media(max-width:700px){
+ .ref-header{position:sticky;top:0;height:48px;justify-content:flex-start;z-index:40;border-bottom:1px solid #e5eee0;box-shadow:0 2px 9px #123d2608;padding-inline:14px}
+ .ref-header>.ref-menu-toggle{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:10px;color:#07552d;background:none}
+ .ref-header>.ref-menu-toggle svg{width:26px;height:26px;stroke-width:2.5}
+ .ref-menu{display:grid;grid-template-columns:1fr;gap:0;top:calc(100% + 5px);inset-inline:12px;border-radius:16px;padding:10px 16px 14px;max-height:calc(100dvh - 70px);overflow:auto;background:#fffffff7;backdrop-filter:blur(16px)}
+ .ref-menu>a{padding:12px 8px;border-bottom:1px solid #e9f0e4;font-size:15px;line-height:1.5;color:#174d28;min-height:46px}
+ .ref-menu .ref-lang{justify-self:start;margin:14px 6px 0}.ref-menu .ref-lang button{font-size:13px;min-height:36px;min-width:43px;padding:7px 12px}
+ .ref-logo{transform:none;padding:0;overflow:hidden;background:#fff;border:0}.ref-logo>img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+ .ref-footer>div>img{width:52px;height:52px;border-radius:50%;object-fit:contain}
+}

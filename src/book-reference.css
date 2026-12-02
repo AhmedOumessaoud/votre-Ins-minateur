@@ -1,0 +1,44 @@
+.book-reference{position:relative;isolation:isolate;background:radial-gradient(ellipse at 20% 55%,#f3f8ee,#fff 65%);padding:48px 0 30px;overflow:hidden;scroll-margin-top:70px;color:#14221b}
+.book-reference-inner{width:min(1140px,calc(100% - 50px));margin:auto;display:grid;grid-template-columns:.92fr 1.08fr;gap:32px;direction:ltr;align-items:center}
+.book-reference-visual{min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center}
+.book-reference .book-reference-visual>img{width:100%;height:100%;max-height:490px;object-fit:contain;filter:drop-shadow(7px 14px 9px #173d2424)}
+.book-reference-copy{text-align:center;min-width:0;padding-bottom:12px}
+.book-reference-copy h2{display:flex;align-items:center;justify-content:center;gap:13px;font-size:clamp(25px,2.8vw,40px);font-weight:900;line-height:1.45;color:#104e22}
+.book-reference-copy h2>svg{width:43px;height:43px;flex:0 0 43px;stroke-width:1.7;color:#236d2b}
+.book-reference-copy h2>span{min-width:0}
+.book-reference-copy h3{font:600 18px/1.5 Inter,sans-serif;color:#17231b;margin-top:3px}
+.book-reference-copy>p{font-size:20px;line-height:1.85;font-weight:700;max-width:530px;margin:25px auto 27px;color:#20261f}
+.book-reference-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:26px;gap:0;direction:inherit}
+.book-reference-features>div{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;padding-inline:12px;min-width:0;font-size:17px;font-weight:800;line-height:1.6}
+.book-reference-features>div:not(:last-child):after{content:'';position:absolute;inset-inline-end:0;top:2px;bottom:4px;width:1px;background:linear-gradient(transparent,#7caa8a,transparent)}
+.book-reference-features>div>svg{width:35px;height:35px;color:#2a901c;flex:0 0 35px;stroke-width:2.2}
+.book-gears{position:relative;display:block;width:40px;height:35px;flex:0 0 35px;color:#2a901c}
+.book-gears>svg:first-child{position:absolute;width:26px;height:26px;left:0;bottom:0;stroke-width:2.3}
+.book-gears>svg:last-child{position:absolute;width:21px;height:21px;right:0;top:0;stroke-width:2.3}
+.book-reference .book-reference-buy{display:flex;align-items:center;justify-content:center;gap:15px;padding:12px 20px;width:100%;min-height:53px;border-radius:36px;color:#fff;background:linear-gradient(#55ab1d,#006322 85%);border:1px solid #afd58d;box-shadow:inset 0 2px 3px #ffffff70,0 5px 10px #174e2620;font:800 23px/1.5 Cairo,Inter,sans-serif;cursor:pointer}
+.book-reference-buy>svg{display:block;width:34px;height:34px;flex:0 0 34px}
+.book-reference-buy>span{min-width:0}
+.book-reference-buy:hover{filter:brightness(1.06)}
+.book-reference-note{display:block;text-align:center;font-size:10px;color:#81917a;margin-top:11px;position:relative;z-index:1}
+.book-reference>.book-wave{position:absolute;left:0;width:100%;z-index:-1;pointer-events:none}
+.book-reference>.book-wave-top{top:0;height:35px}.book-reference>.book-wave-bottom{bottom:0;height:75px}
+@media(max-width:700px){
+ .book-reference{padding:22px 0 20px}
+ .book-reference-inner{width:calc(100% - 20px);grid-template-columns:.85fr 1.15fr;gap:8px}
+ .book-reference .book-reference-visual>img{max-height:380px;min-height:235px;object-fit:contain}
+ .book-reference-copy{padding-bottom:0}
+ .book-reference-copy h2{font-size:clamp(16px,4.25vw,29px);gap:5px;line-height:1.45}
+ .book-reference-copy h2>svg{width:clamp(23px,5.8vw,39px);height:clamp(23px,5.8vw,39px);flex:0 0 auto}
+ .book-reference-copy h3{font-size:clamp(8px,1.9vw,13px);line-height:1.4;margin-top:4px}
+ .book-reference-copy>p{font-size:clamp(11px,2.65vw,18px);line-height:1.65;margin:13px auto 15px;font-weight:700}
+ .book-reference-features{margin-bottom:15px}
+ .book-reference-features>div{gap:7px;font-size:clamp(9px,2.15vw,15px);line-height:1.6;padding-inline:5px}
+ .book-reference-features>div>svg{width:clamp(23px,5.3vw,35px);height:clamp(23px,5.3vw,35px);flex:0 0 auto}
+ .book-gears{width:30px;height:27px;flex:0 0 27px}.book-gears>svg:first-child{width:21px;height:21px}.book-gears>svg:last-child{width:17px;height:17px}
+ .book-reference .book-reference-buy{gap:7px;padding:7px 9px;min-height:37px;font-size:clamp(11px,2.8vw,19px);line-height:1.5}
+ .book-reference-buy>svg{width:clamp(22px,5.3vw,35px);height:clamp(22px,5.3vw,35px);flex:0 0 auto}
+ .book-reference-note{font-size:8px;margin-top:9px;padding-inline:10px}
+ .book-reference>.book-wave-top{height:20px}.book-reference>.book-wave-bottom{height:47px}
+ .book-reference[dir=ltr] .book-reference-copy h2{font-size:clamp(14px,3.4vw,23px)}
+ .book-reference[dir=ltr] .book-reference-buy{font-size:clamp(10px,2.3vw,16px)}
+}
