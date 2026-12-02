@@ -1,5 +1,5 @@
 ﻿export type Pair = [string,string];
-export const config = { whatsapp: '', phone: '', email: '', address: '', facebook: 'https://www.facebook.com/share/1HthLSaD6s/', bookPrice: null, officialLogo: '', bookCover: '' };
+export const config = { whatsapp: '', phone: '', email: '', address: '', facebook: 'https://www.facebook.com/share/1HthLSaD6s/', bookPrice: null, officialLogo: '', bookCover: '/assets/book.webp' };
 export const nav: Pair[] = [['الرئيسية','Accueil'],['عن التعاونية','À propos'],['خدماتنا','Services'],['السلالات','Races'],['الملقحون','Annuaire'],['دليل الملقح','Le guide'],['نصائح','Conseils']];
 export const navIds=['home','about','services','breeds','directory','book','articles'];
 export const services: {name:Pair; description:Pair;icon:string}[] = [
@@ -35,4 +35,5 @@ export const regions: {name:Pair;provinces:string[]}[]=[
 {name:['الداخلة وادي الذهب','Dakhla-Oued Ed-Dahab'],provinces:['Oued Ed-Dahab','Aousserd']}];
 export const members: {name:Pair;region:number;province:string;areas:Pair}[]=[{name:['ملقح تجريبي — فاس','Profil démo — Fès'],region:2,province:'Fès',areas:['فاس ومحيطها','Fès et alentours'] as Pair},{name:['ملقح تجريبي — القنيطرة','Profil démo — Kénitra'],region:3,province:'Kénitra',areas:['القنيطرة ومحيطها','Kénitra et alentours'] as Pair},{name:['ملقح تجريبي — بني ملال','Profil démo — Béni Mellal'],region:4,province:'Béni Mellal',areas:['بني ملال ومحيطها','Béni Mellal et alentours'] as Pair}];
 export const articles:{title:Pair;category:Pair;image:string}[]=[{title:['كيف تختار السلالة المناسبة لقطيعك؟','Comment choisir la race adaptée à votre troupeau ?'],category:['تحسين السلالات','Génétique'],image:'breed-0'},{title:['حفظ ونقل جرعات التلقيح','Conservation et transport des doses'],category:['ممارسات مهنية','Pratiques professionnelles'],image:'nitrogen'},{title:['العناية بالأبقار بعد التلقيح','Accompagner les vaches après l’insémination'],category:['صحة القطيع','Bien-être du troupeau'],image:'breed-1'},{title:['التعرف على علامات الشبق','Reconnaître les signes de chaleurs'],category:['متابعة التكاثر','Reproduction'],image:'breed-3'},{title:['تغذية القطيع وأهمية التلقيح','Alimentation et intérêt de l’insémination'],category:['مواكبة المربين','Accompagnement'],image:'hero'}];
+
 
